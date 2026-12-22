@@ -1,0 +1,11 @@
+keyword(title): description
+
+keyword:
+- refactor -> a change that neither fixes a bug nor adds a feature
+- feat -> a new feature
+- fix -> a bug fix
+- perf -> improves performance
+- style -> code style changes
+- test -> adding or correcting tests
+- docs -> changes to documentation
+- ci -> changes to CI configuration

@@ -5,9 +5,9 @@ import type { MetadataRoute } from "next";
 export default function manifest(): MetadataRoute.Manifest {
   return {
     id: "/",
-    name: "Alisa",
-    short_name: "Alisa",
-    description: "The true lover’s application",
+    name: "",
+    short_name: "",
+    description: "",
 
     start_url: "/",
     scope: "/",
@@ -15,24 +15,24 @@ export default function manifest(): MetadataRoute.Manifest {
     display: "standalone",
     display_override: ["standalone"],
 
-    background_color: "#FDA5D5",
-    theme_color: "#FDA5D5",
+    background_color: "",
+    theme_color: "",
 
     icons: [
       {
-        src: "/pwa-icons/icon-192.png",
+        src: "",
         sizes: "192x192",
         type: "image/png",
         purpose: "any",
       },
       {
-        src: "/pwa-icons/icon-512.png",
+        src: "",
         sizes: "512x512",
         type: "image/png",
         purpose: "any",
       },
       {
-        src: "/pwa-icons/icon-512-maskable.png",
+        src: "",
         sizes: "512x512",
         type: "image/png",
         purpose: "maskable",

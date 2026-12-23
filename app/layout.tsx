@@ -1,7 +1,7 @@
 import "./globals.css";
 import ServiceWorkerRegister from "@/lib/client/providers/Component.sw.register";
-import Client_provider_react_query from "@/lib/client/providers/Client.provider.react.query";
-import Component_client_provider_toats_notification from "@/lib/client/providers/Client.provider.toats.notification";
+import ClientProviderReactQuery from "@/lib/client/providers/Client.provider.react.query";
+import ClientProviderToatsNotification from "@/lib/client/providers/Client.provider.toats.notification";
 
 // export const generateMetadata = (): Metadata => {
 //   return {
@@ -27,7 +27,7 @@ export default function RootLayout({
     <html lang="en" dir={`rtl`} className="font-kalameh">
       <body>
         <ServiceWorkerRegister />
-        <ComponentClientProviderToatsNotification />
+        <ClientProviderToatsNotification />
         <ClientProviderReactQuery>{children}</ClientProviderReactQuery>
       </body>
     </html>

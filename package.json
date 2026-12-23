@@ -6,8 +6,8 @@
     "dev": "next dev --port 3001",
     "build": "next build",
     "start": "next start --hostname 127.0.0.1 --port 3001",
-    "pgt": "npx pgtyped -c pgtyped.config.js",
-    "authm": "npx auth migrate -c ./lib/auth/auth.init.ts",
+    "pg": "npx pgtyped -c pgtyped.config.js",
+    "auth": "npx auth migrate -c ./lib/auth/auth.init.ts",
     "lint": "eslint"
   },
   "dependencies": {

@@ -2,7 +2,7 @@
 
 import { useToast } from "../states/client.state.toast";
 
-const ComponentClientProviderToatsNotification = () => {
+const ClientProviderToatsNotification = () => {
   const toasts = useToast((state) => state.toasts);
   const removeToast = useToast((state) => state.removeToast);
 
@@ -32,4 +32,4 @@ const ComponentClientProviderToatsNotification = () => {
   );
 };
 
-export default ComponentClientProviderToatsNotification;
+export default ClientProviderToatsNotification;
